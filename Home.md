@@ -11,8 +11,8 @@
 * Sent sample code of Socket-options-Ipv4 and Socket-options-Ipv6 for Review after Cleanup the code.
 * Got feedback for Mentor.
 * Worked on formatting changes specified on the feedback.
-## Week 4 (May 01 - May 02 , 2020)
+## Week 3 (May 01 - May 02 , 2020)
 * Cleaned up fragmentation-Ipv6.py, ping6.py, radvd.py
-## Week 5 (May 04 - May 9, 2020)
+## Week 4 (May 04 - May 9, 2020)
 * Cleaned up icmpv6-redirect.py, simple-global-routing.py, test-ipv6.py, wsn-ping6.py
 * Sent to Mentor for Review.
